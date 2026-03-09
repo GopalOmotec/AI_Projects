@@ -1,0 +1,16 @@
+#Run these commands
+# pip install opencv-python pygame numpy mediapipe && echo "Libraries installed successfully"
+#pip install opencv-python pygame numpy mediapipe
+#pip install -r requirements.txt
+
+opencv-python==4.8.1.78
+pygame==2.5.2
+numpy==1.24.3
+mediapipe==0.10.9
+PyOpenGL==3.1.7
+PyOpenGL_accelerate==3.1.7
+deepface==0.0.93
+tensorflow==2.15.0 
+pillow==10.1.0
+emoji==2.8.0
+pyserial==3.5
